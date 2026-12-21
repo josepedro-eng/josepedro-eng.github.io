@@ -513,3 +513,41 @@ a {
     color: #facc15;
     font-weight: 600;
 }
+
+.subtitulo-secao {
+    font-size: 22px;
+    margin: 56px 0 20px;
+}
+
+.academicos-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.academico {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.academico h4 {
+    font-size: 18px;
+}
+
+.academico p {
+    color: var(--cor-suave);
+    font-size: 15px;
+}
+
+.academico .tags {
+    margin-top: auto;
+}
+
+.academico .etiqueta {
+    align-self: flex-start;
+}
