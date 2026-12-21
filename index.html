@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Pedro Ribeiro Silva | Desenvolvimento e QA</title>
+    <meta name="description" content="Portfólio de José Pedro Ribeiro Silva, estudante de Engenharia de Software no Inatel. Projetos de desenvolvimento web, banco de dados e qualidade de software.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f8cff'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'%3EJP%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="menu">
+        <a href="#inicio" class="menu-marca">José Pedro<span>.</span></a>
+
+        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+        <nav id="menu-links">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#trajetoria">Trajetória</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <p class="hero-ola">Olá, eu sou</p>
+                <h1>José Pedro Ribeiro Silva</h1>
+                <p class="hero-cargo">Estudante de Engenharia de Software · Desenvolvimento Web e QA</p>
+                <p class="hero-texto">
+                    Crio sites e sistemas que resolvem problemas reais, com atenção à qualidade
+                    em cada detalhe. Busco meu primeiro estágio ou vaga júnior em desenvolvimento
+                    de software ou QA.
+                </p>
+                <p class="hero-local">Minas Gerais, Brasil · Disponível para trabalho remoto</p>
+
+                <div class="hero-botoes">
+                    <a href="#projetos" class="botao">Ver projetos</a>
+                    <a href="https://www.linkedin.com/in/jos%C3%A9-pedro-72a092373/" class="botao botao-contorno" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/josepedro-eng" class="botao botao-contorno" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Sobre mim</h2>
+
+                <div class="sobre-grade">
+                    <div class="sobre-texto">
+                        <p>
+                            Sou estudante de <strong>Engenharia de Software no Inatel</strong> e estagiário
+                            na área de <strong>redes móveis</strong>, onde trabalho com verificação de
+                            conformidade técnica e controle de qualidade.
+                        </p>
+                        <p>
+                            Essa experiência me ensinou a olhar para um sistema com olhos de quem testa:
+                            entender o que deveria acontecer, conferir o que realmente acontece e
+                            documentar a diferença. Levo isso para os meus projetos, que vão de sites
+                            responsivos a sistemas com banco de dados, login e upload de fotos, incluindo
+                            um catálogo que está em uso por uma loja de verdade.
+                        </p>
+                        <p>
+                            Quero crescer como desenvolvedor e na área de qualidade de software,
+                            unindo código bem feito e testes.
+                        </p>
+                    </div>
+
+                    <ul class="sobre-fatos">
+                        <li><span>Formação</span>Engenharia de Software · Inatel</li>
+                        <li><span>Hoje</span>Estagiário em redes móveis · Inatel</li>
+                        <li><span>Busco</span>Estágio ou vaga júnior em Dev ou QA</li>
+                        <li><span>Modelo</span>Remoto, de preferência</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao secao-alternada">
+            <div class="container">
+                <h2 class="titulo-secao">Projetos</h2>
+
+                <article class="projeto">
+                    <a href="https://nubia-semijoias.netlify.app" class="projeto-imagem" target="_blank" rel="noopener">
+                        <img src="assets/img/projeto-nubia.jpg" alt="Catálogo online da Núbia Semi-Joias com fotos e preços das peças" loading="lazy">
+                    </a>
+                    <div class="projeto-info">
+                        <span class="etiqueta-destaque">Em uso por uma loja real</span>
+                        <h3>Núbia Semi-Joias: catálogo e controle de estoque</h3>
+                        <p>
+                            Sistema feito para uma loja de semijoias. Os clientes navegam pelo catálogo
+                            e pedem pelo WhatsApp; a dona da loja cadastra as peças com foto direto pelo
+                            celular e controla o estoque num painel com login.
+                        </p>
+                        <ul class="projeto-destaques">
+                            <li>Catálogo público com busca e filtro por categoria</li>
+                            <li>Área administrativa protegida por login</li>
+                            <li>Upload de fotos tiradas pelo celular, comprimidas no navegador</li>
+                            <li>Banco PostgreSQL com regras de segurança por linha (RLS)</li>
+                            <li>Peças esgotadas saem do catálogo automaticamente</li>
+                        </ul>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Netlify</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://nubia-semijoias.netlify.app" class="botao" target="_blank" rel="noopener">Ver site</a>
+                            <a href="https://github.com/josepedro-eng/nubia-semijoias" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto">
+                    <a href="https://josepedro-eng.github.io/site-barbearia/" class="projeto-imagem" target="_blank" rel="noopener">
+                        <img src="assets/img/projeto-barbearia.jpg" alt="Página inicial do site da Barbearia Ouros" loading="lazy">
+                    </a>
+                    <div class="projeto-info">
+                        <span class="etiqueta">Site institucional</span>
+                        <h3>Barbearia Ouros</h3>
+                        <p>
+                            Site institucional responsivo para uma barbearia, com apresentação dos
+                            serviços e preços, galeria, depoimentos e contato direto pelo WhatsApp.
+                        </p>
+                        <ul class="projeto-destaques">
+                            <li>Layout responsivo com Flexbox e Grid</li>
+                            <li>Menu para celular feito com JavaScript</li>
+                            <li>Botão de agendamento pelo WhatsApp e mapa integrado</li>
+                            <li>HTML semântico e boas práticas de acessibilidade</li>
+                        </ul>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://josepedro-eng.github.io/site-barbearia/" class="botao" target="_blank" rel="noopener">Ver site</a>
+                            <a href="https://github.com/josepedro-eng/site-barbearia" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <p class="mais-projetos">
+                    Novos projetos em andamento. Acompanhe no
+                    <a href="https://github.com/josepedro-eng" target="_blank" rel="noopener">meu GitHub</a>.
+                </p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Habilidades</h2>
+
+                <div class="habilidades-grade">
+                    <div class="habilidade-grupo">
+                        <h3>Linguagens</h3>
+                        <ul class="tags"><li>Java</li><li>Python</li><li>JavaScript</li><li>C++</li></ul>
+                    </div>
+                    <div class="habilidade-grupo">
+                        <h3>Web</h3>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>Design responsivo</li></ul>
+                    </div>
+                    <div class="habilidade-grupo">
+                        <h3>Banco de dados</h3>
+                        <ul class="tags"><li>SQL</li><li>PostgreSQL</li><li>Supabase</li></ul>
+                    </div>
+                    <div class="habilidade-grupo">
+                        <h3>Testes e qualidade</h3>
+                        <ul class="tags"><li>Playwright</li><li>Controle de qualidade</li><li>Six Sigma</li></ul>
+                    </div>
+                    <div class="habilidade-grupo">
+                        <h3>Dados</h3>
+                        <ul class="tags"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
+                    </div>
+                    <div class="habilidade-grupo">
+                        <h3>Ferramentas</h3>
+                        <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Netlify</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trajetoria" class="secao secao-alternada">
+            <div class="container">
+                <h2 class="titulo-secao">Trajetória</h2>
+
+                <ol class="linha-tempo">
+                    <li>
+                        <span class="linha-tempo-data">Atual</span>
+                        <h3>Estagiário · Redes Móveis</h3>
+                        <p class="linha-tempo-local">Inatel</p>
+                        <p>Verificação de conformidade técnica e controle de qualidade.</p>
+                    </li>
+                    <li>
+                        <span class="linha-tempo-data">Previsão: dez/2028</span>
+                        <h3>Bacharelado em Engenharia de Software</h3>
+                        <p class="linha-tempo-local">Inatel · Instituto Nacional de Telecomunicações</p>
+                        <p>Programação orientada a objetos, análise de dados, banco de dados e engenharia de software.</p>
+                    </li>
+                    <li>
+                        <span class="linha-tempo-data">Out/2026</span>
+                        <h3>White Belt Six Sigma</h3>
+                        <p class="linha-tempo-local">RL&amp;Associados</p>
+                        <p>Fundamentos de melhoria de processos e qualidade.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contato" class="secao">
+            <div class="container contato">
+                <h2 class="titulo-secao">Vamos conversar?</h2>
+                <p class="contato-texto">
+                    Estou aberto a oportunidades de estágio, vagas júnior e projetos freelance.
+                </p>
+
+                <div class="contato-grade">
+                    <a href="mailto:josepedroribeirosilva10@gmail.com" class="contato-card">
+                        <span class="contato-tipo">E-mail</span>
+                        <span class="contato-valor">josepedroribeirosilva10@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jos%C3%A9-pedro-72a092373/" class="contato-card" target="_blank" rel="noopener">
+                        <span class="contato-tipo">LinkedIn</span>
+                        <span class="contato-valor">José Pedro</span>
+                    </a>
+                    <a href="https://github.com/josepedro-eng" class="contato-card" target="_blank" rel="noopener">
+                        <span class="contato-tipo">GitHub</span>
+                        <span class="contato-valor">josepedro-eng</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; <span id="ano">2026</span> José Pedro Ribeiro Silva</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
