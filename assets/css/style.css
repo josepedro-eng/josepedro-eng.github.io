@@ -298,7 +298,7 @@ a {
     margin-top: 18px;
 }
 
-.etiqueta, .etiqueta-destaque {
+.etiqueta, .etiqueta-destaque, .etiqueta-venda {
     display: inline-block;
     font-size: 12px;
     font-weight: 600;
@@ -492,4 +492,24 @@ a {
     .contato-grade {
         grid-template-columns: repeat(3, 1fr);
     }
+}
+
+.etiqueta-venda {
+    background-color: rgba(250, 204, 21, 0.12);
+    color: #facc15;
+    border: 1px solid rgba(250, 204, 21, 0.4);
+    margin-left: 6px;
+}
+
+.projeto-venda {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-left: 3px solid #facc15;
+    background-color: rgba(250, 204, 21, 0.06);
+    border-radius: 4px;
+}
+
+.projeto-venda a {
+    color: #facc15;
+    font-weight: 600;
 }
