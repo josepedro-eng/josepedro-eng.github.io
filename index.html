@@ -6,7 +6,7 @@
     <title>José Pedro Ribeiro Silva | Desenvolvimento e QA</title>
     <meta name="description" content="Portfólio de José Pedro Ribeiro Silva, estudante de Engenharia de Software no Inatel. Projetos de desenvolvimento web, banco de dados e qualidade de software.">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f8cff'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'%3EJP%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
     <header class="menu">
@@ -90,6 +90,7 @@
                     </a>
                     <div class="projeto-info">
                         <span class="etiqueta-destaque">Em uso por uma loja real</span>
+                        <span class="etiqueta-venda">Disponível para venda</span>
                         <h3>Núbia Semi-Joias: catálogo e controle de estoque</h3>
                         <p>
                             Sistema feito para uma loja de semijoias. Os clientes navegam pelo catálogo
@@ -103,6 +104,10 @@
                             <li>Banco PostgreSQL com regras de segurança por linha (RLS)</li>
                             <li>Peças esgotadas saem do catálogo automaticamente</li>
                         </ul>
+                        <p class="projeto-venda">
+                            Tem uma loja? Faço um catálogo igual para o seu negócio, com os seus produtos, as suas
+                            fotos e o seu painel de estoque. <a href="#contato">Fale comigo</a>.
+                        </p>
                         <ul class="tags">
                             <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Netlify</li>
                         </ul>
@@ -133,12 +138,50 @@
                             <li>Preço calculado no banco e regras de segurança (RLS), sem como alterar o valor pelo navegador</li>
                             <li>Cadastro de produtos com foto, controle de esgotados e loja aberta ou fechada</li>
                         </ul>
+                        <p class="projeto-venda">
+                            Tem uma lanchonete, pizzaria ou hamburgueria? Personalizo este cardápio com o nome, os
+                            produtos, as fotos e o WhatsApp do seu negócio. <a href="#contato">Fale comigo</a>.
+                        </p>
                         <ul class="tags">
                             <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Realtime</li>
                         </ul>
                         <div class="projeto-links">
                             <a href="https://josepedro-eng.github.io/cardapio-digital/" class="botao" target="_blank" rel="noopener">Ver site</a>
                             <a href="https://github.com/josepedro-eng/cardapio-digital" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto">
+                    <a href="https://josepedro-eng.github.io/confeitaria-dv/" class="projeto-imagem" target="_blank" rel="noopener">
+                        <img src="assets/img/projeto-confeitaria.jpg" alt="Página inicial do site da Confeitaria DV com logo e confeiteira" loading="lazy">
+                    </a>
+                    <div class="projeto-info">
+                        <span class="etiqueta">Confeitaria com pedidos online</span>
+                        <span class="etiqueta-venda">Disponível para venda</span>
+                        <h3>Confeitaria DV: cardápio, encomendas e painel</h3>
+                        <p>
+                            Site para confeitarias: o cliente escolhe bolos, mousses e docinhos, separa o que é
+                            pronta-entrega do que é encomenda com data marcada e faz o pedido pelo celular. A dona
+                            acompanha tudo num painel e avisa o cliente pelo WhatsApp a cada etapa.
+                        </p>
+                        <ul class="projeto-destaques">
+                            <li>Pronta-entrega e encomenda, com data mínima de antecedência configurável</li>
+                            <li>Doces com tamanhos e preços diferentes (P, M e G, caixa com 6, cento)</li>
+                            <li>Entrega ou retirada, com endereço preenchido pelo CEP e taxa de entrega</li>
+                            <li>Painel com pedidos em tempo real, status do pedido e mensagem pronta para o WhatsApp</li>
+                            <li>Cadastro de doces com foto, categorias e loja aberta ou fechada, tudo pelo painel</li>
+                        </ul>
+                        <p class="projeto-venda">
+                            Faz bolos ou doces por encomenda? Personalizo este site com a sua marca, os seus doces e
+                            o seu WhatsApp. <a href="#contato">Fale comigo</a>.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Realtime</li>
+                        </ul>
+                        <div class="projeto-links">
+                            <a href="https://josepedro-eng.github.io/confeitaria-dv/" class="botao" target="_blank" rel="noopener">Ver site</a>
+                            <a href="https://github.com/josepedro-eng/confeitaria-dv" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
                         </div>
                     </div>
                 </article>
@@ -176,6 +219,48 @@
                         </div>
                     </div>
                 </article>
+
+                <h3 class="subtitulo-secao">Outros projetos</h3>
+                <div class="academicos-grade">
+                    <article class="academico">
+                        <span class="etiqueta">Java · API REST</span>
+                        <h4>API de Finanças Pessoais</h4>
+                        <p>
+                            API em Java com Spring Boot para controlar receitas e despesas, com login por token,
+                            categorias e resumo do mês, e um app web simples para usar no dia a dia.
+                        </p>
+                        <ul class="projeto-destaques">
+                            <li>Autenticação com JWT e Spring Security</li>
+                            <li>PostgreSQL com JPA/Hibernate e documentação no Swagger</li>
+                            <li>Testes automatizados com MockMvc</li>
+                            <li>Publicada com Docker no Render, banco no Neon</li>
+                        </ul>
+                        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li></ul>
+                        <div class="projeto-links">
+                            <a href="https://api-financas-uhi5.onrender.com" class="botao" target="_blank" rel="noopener">Ver app</a>
+                            <a href="https://github.com/josepedro-eng/api-financias" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
+                        </div>
+                    </article>
+
+                    <article class="academico">
+                        <span class="etiqueta">Ferramenta pessoal</span>
+                        <h4>Minhas Candidaturas</h4>
+                        <p>
+                            App para acompanhar candidaturas a vagas e propostas de freela: cada pessoa cria a
+                            própria conta e controla o status de cada candidatura.
+                        </p>
+                        <ul class="projeto-destaques">
+                            <li>Cadastro e login, com os dados de cada usuário separados (RLS)</li>
+                            <li>Resumo com totais, entrevistas e aprovações</li>
+                            <li>Filtros por tipo, status e busca</li>
+                        </ul>
+                        <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li></ul>
+                        <div class="projeto-links">
+                            <a href="https://josepedro-eng.github.io/minhas-candidaturas/" class="botao" target="_blank" rel="noopener">Ver app</a>
+                            <a href="https://github.com/josepedro-eng/minhas-candidaturas" class="botao botao-contorno" target="_blank" rel="noopener">Código</a>
+                        </div>
+                    </article>
+                </div>
 
                 <h3 class="subtitulo-secao">Projetos acadêmicos · Inatel</h3>
                 <div class="academicos-grade">
